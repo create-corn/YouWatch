@@ -1,0 +1,5 @@
+so... as it turns out, file is too big for GitHub to upload
+
+List of links (Google Drive) to download project:
+https://drive.google.com/file/d/1uwep4dwbDdZf1yINnuNHu55TS8rtp59J/view?usp=sharing
+- desc: Version 1 for x86_64 (64 bit system)
