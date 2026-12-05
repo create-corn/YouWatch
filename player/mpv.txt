@@ -1,0 +1,4 @@
+download mpv from official resources, be sure that's not scammers website or something like that
+i downloaded mpv from https://github.com/zhongfly/mpv-winbuild/releases if i remember right
+
+after downloading archive, unpack it in this folder ("player" folder), and delete this txt file (you'll not need this file)
