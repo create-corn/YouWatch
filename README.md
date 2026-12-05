@@ -14,5 +14,10 @@ This project doesn't include executables (.exe) of YTDLP and MPV, for some reaso
 2. MPV.exe is heavy file (over 100mb)
 3. You can download them by yourself (on official sites and places they can be downloaded)
 
+This is source code, but you can download prepared executable (.exe) of project in folder "ready for download".\
+Currently it's for windows only, and i'm not sure it will work fine on your pc or any pc that doesn't mine.\
+(I warned you. If you downloaded project's prepared .exe and it didn't work, try another executables, maybe your pc's architecture don't support this one)\
+I'm ready for fixing issues, but because i'm lazy, they could be not fixed fast.
+
 \
 That's all i wanted to say, enjoy this app, or maybe not, that's ur choice:D
