@@ -1,0 +1,7 @@
+And as you can understand, because it's source code, you'll need to download some Libs:
+1. PySide6 (Project use it for all of UI, player not included, it's MPV, more in player/mpv.txt file)
+2. yt-dlp (to download video data, channels data, and have all of yt-dlp functional in app)
+3. PyInstaller (optional. Download if you want to build project yourself, if you don't trust me or something)
+
+\
+that's all for this file, at least for now
